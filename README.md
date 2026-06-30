@@ -46,3 +46,6 @@ Fabiana Bourdokan
 ## Disciplina
 
 Trabalho desenvolvido para a disciplina Desenvolver Sistemas de Informação ministrada pela professora Claudia Pimentel.
+
+<img width="619" height="434" alt="image" src="https://github.com/user-attachments/assets/39426894-fcc2-4277-a63d-9f69a8f2ff38" />
+
