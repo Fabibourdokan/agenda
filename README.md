@@ -39,9 +39,9 @@ original do banco de dados.
 3. Compile e execute o projeto (F5).
 4. O banco de dados e a tabela de contatos são criados automaticamente na primeira execução.
 
-## Autora
+## Autores
 
-Fabiana Bourdokan
+Alan Mohr - Fabiana Bourdokan - Gabriel Brito - Natália Almeida
 
 ## Disciplina
 
