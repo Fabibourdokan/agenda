@@ -1,10 +1,13 @@
-# Agenda-Windows-Form
-
 # Agenda - Sistema de Cadastro de Contatos
 
 Sistema desktop desenvolvido em C# com Windows Forms para gerenciamento de contatos, 
 permitindo cadastrar, consultar, alterar e excluir registros de forma simples e organizada. 
 O projeto utiliza banco de dados local (SQLite) para persistência dos dados.
+
+Este trabalho é uma evolução do [projeto-base de Agenda](https://github.com/claupimentel/Agenda-Windows-Form) 
+fornecido pela professora Claudia Pimentel, com a implementação de melhorias de usabilidade, 
+validação de dados, organização do código e experiência do usuário, mantendo a estrutura 
+original do banco de dados.
 
 ## Funcionalidades
 
@@ -35,3 +38,11 @@ O projeto utiliza banco de dados local (SQLite) para persistência dos dados.
 2. Abra o arquivo `.sln` no Visual Studio.
 3. Compile e execute o projeto (F5).
 4. O banco de dados e a tabela de contatos são criados automaticamente na primeira execução.
+
+## Autora
+
+Fabiana Bourdokan
+
+## Disciplina
+
+Trabalho desenvolvido para a disciplina Desenvolver Sistemas de Informação ministrada pela professora Claudia Pimentel.
